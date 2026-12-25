@@ -1,3 +1,6 @@
+> **原作出處**
+> 本 repo 是 fork(複製)自 [cyber-xiaoya/cyber-xiaoya-live](https://github.com/cyber-xiaoya/cyber-xiaoya-live)。原作者：天工開幀，授權條款見 [LICENSE](./LICENSE)（AGPL-3.0）。
+
 # 赛博小雅直播版 · 组件版数字人（Vidu s2）
 
 > 🍎 **Mac / Apple Silicon** 用户请看 [macOS 启动指南](README-MAC.md)。
